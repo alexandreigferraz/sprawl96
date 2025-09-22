@@ -1,0 +1,1083 @@
+5
+hangar________________kills:_44/__4____
+4097.000000
+100.000000
+0.000000
+0.000000
+50.000000
+0.000000
+0.000000
+1.000000
+0.000000
+0.000000
+0.000000
+0.000000
+0.000000
+0.000000
+0.000000
+0.000000
+1
+hangar
+173.478491
+m
+mmnmmommommnonmmonqnmmo
+abcdefghijklmnopqrstuvwxyzyxwvutsrqponmlkjihgfedcba
+mmmmmaaaaammmmmaaaaaabcdefgabcdefg
+mamamamamama
+jklmnopqrstuvwxyzyxwvutsrqponmlkj
+nmonqnmomnmomomno
+mmmaaaabcdefgmmmmaaaammmaamm
+mmmaaammmaaammmabcdefaaaammmmabcdefmmmaaaa
+aaaaaaaazzzzzzzz
+mmamammmmammamamaaamammma
+abcdefghijklmnopqrrqponmlkjihgfedcba
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+a
+{
+"self" "8"
+"other" "0"
+"world" "0"
+"time" "173.466476"
+"frametime" "0.015996"
+"force_retouch" "0.000000"
+"mapname" "hangar"
+"deathmatch" "0.000000"
+"coop" "0.000000"
+"teamplay" "0.000000"
+"serverflags" "0.000000"
+"total_secrets" "0.000000"
+"total_monsters" "4.000000"
+"found_secrets" "0.000000"
+"killed_monsters" "44.000000"
+"parm1" "4097.000000"
+"parm2" "100.000000"
+"parm3" "0.000000"
+"parm4" "0.000000"
+"parm5" "50.000000"
+"parm6" "0.000000"
+"parm7" "0.000000"
+"parm8" "1.000000"
+"parm9" "0.000000"
+"parm10" "0.000000"
+"parm11" "0.000000"
+"parm12" "0.000000"
+"parm13" "0.000000"
+"parm14" "0.000000"
+"parm15" "0.000000"
+"parm16" "0.000000"
+"trace_allsolid" "0.000000"
+"trace_startsolid" "0.000000"
+"trace_fraction" "0.051717"
+"trace_plane_dist" "0.000000"
+"trace_ent" "0"
+"trace_inopen" "1.000000"
+"trace_inwater" "0.000000"
+"msg_entity" "0"
+"movedist" "18.000000"
+"gameover" "0.000000"
+"string_null" ""
+"newmis" "15"
+"activator" "1"
+"damage_attacker" "1"
+"framecount" "12196.000000"
+"skill" "1.000000"
+"wind_ent" "0"
+"multi_head" "0"
+"armorstats.body_resistance" "0.600000"
+"armorstats.body_mitigation" "2.000000"
+"armorstats.head_resistance" "0.300000"
+"armorstats.head_mitigation" "2.000000"
+"armorstats.explosives_resistance" "0.200000"
+"grenade_handler" "25"
+"enemy_vis" "1.000000"
+"enemy_infront" "1.000000"
+"enemy_range" "1.000000"
+"enemy_yaw" "267.000000"
+"sight_entity" "33"
+"sight_entity_time" "142.126328"
+"lastspawn" "0"
+"bodyqueue_head" "2"
+"modelindex_eyes" "3.000000"
+"modelindex_player" "2.000000"
+"intermission_running" "0.000000"
+"intermission_exittime" "0.000000"
+"nextmap" ""
+"s" "0"
+"keyType" ""
+"coop_time" "0.000000"
+"intermission" "0.000000"
+"inter_text" ""
+"trace_debug" "0.000000"
+"skill_head" "0"
+"curTgt" ""
+"trig_cdtrack" "0.000000"
+"le1" "0"
+"le2" "0"
+"lightning_end" "0.000000"
+"hknight_type" "0.000000"
+"wave_number" "5.000000"
+"wave_enemy_quota" "13.000000"
+"spawned_count" "13.000000"
+"spawn_cursor" "7"
+"grid_index" "0.000000"
+"reward_wave_internal" "0.000000"
+"next_spawn_point_item" "0"
+"should_rewards_spawn" "1.000000"
+"was_reward_collected" "1.000000"
+"countdown_timer" "0.000000"
+"player_ref" "1"
+"has_initial_weapon" "1.000000"
+}
+{ // #0
+"modelindex" "1.000000"
+"movetype" "7.000000"
+"solid" "4.000000"
+"classname" "worldspawn"
+"model" "maps/hangar.bsp"
+"wad" "D:\prawl96\ad\prawl96.wad"
+"include" "D:\prawl96\ad\prawl96.wad"
+"model2" "D:\prawl96\ad\prawl96.wad"
+}
+{ // #1
+"modelindex" "2.000000"
+"absmin" "65.826927 -320.968750 -0.968750"
+"absmax" "99.826927 -286.968750 57.031250"
+"movetype" "3.000000"
+"solid" "3.000000"
+"origin" "82.826927 -303.968750 24.031250"
+"oldorigin" "84.131599 -303.968750 25.983418"
+"velocity" "-81.560669 0.000000 0.000000"
+"angles" "-8.580322 88.692627 -3.469182"
+"shakeangle" "-0.329417 -0.078011 0.000000"
+"shakevelocity" "-0.782994 -0.553275 -20.000000"
+"classname" "player"
+"model" "progs/player.mdl"
+"frame" "7.000000"
+"mins" "-16.000000 -16.000000 -24.000000"
+"maxs" "16.000000 16.000000 32.000000"
+"size" "32.000000 32.000000 56.000000"
+"think" "player_run"
+"thinkA" "trailPlayer"
+"nextthinkA" "173.601822"
+"nextthink" "173.495804"
+"health" "158.000000"
+"weapon" "1.000000"
+"weaponmodel" "progs/v_pistol.mdl"
+"weaponframe" "10.000000"
+"currentammo" "16.000000"
+"ammo_nails" "16.000000"
+"ammo_rockets" "2.000000"
+"ammo_cells" "4.000000"
+"items" "4657.000000"
+"takedamage" "2.000000"
+"view_ofs" "0.000000 0.000000 22.000000"
+"v_angle" "25.740967 88.692627 0.000000"
+"netname" "player"
+"flags" "4616.000000"
+"colormap" "1.000000"
+"team" "1.000000"
+"max_health" "100.000000"
+"armorvalue" "16.000000"
+"watertype" "-1.000000"
+"dmg_inflictor" "39"
+"phys_speed" "320.000000"
+"phys_friction" "8.000000"
+"phys_gravity" "0.868561"
+"phys_acceleration" "1.000000"
+"phys_airacceleration" "1.000000"
+"phys_airfriction" "0.100000"
+"player_inputs" "8.000000"
+"entity_type" "1.000000"
+"wallrun" "6.000000"
+"wall_normal" "0.000000 1.000000 0.000000"
+"viewmodeloffset_angles" "-0.000000 0.000000 -0.000000"
+"adrenaline" "1.000000"
+"clip" "1.000000"
+"info_type" "8.000000"
+"info_hp_max" "300.000000"
+"info_head_max" "80.000000"
+"th_pain" "player_pain"
+"th_die" "PlayerDie"
+"trail1" "80.594200 -227.231552 58.412807"
+"trail2" "53.905437 -103.079826 59.892445"
+"trail3" "24.475451 28.100561 38.743515"
+"trail4" "-3.018033 127.766418 125.176773"
+"trail_time" "108.612419"
+"info_stay_time" "72000.000000"
+"info_trace_time" "173.712494"
+"overheal_decay" "175.322632"
+"pistol_finished" "164.945251"
+"gauss_finished" "156.484070"
+"grenade_finished" "142.422516"
+"slide_time" "173.042664"
+"jump_timer" "172.806641"
+"crouch_timer" "173.166595"
+"footstep_timer" "173.648514"
+"quickmelee_model" "progs/v_pistol.mdl"
+"quickmelee_weapon" "1.000000"
+"lastweapon" "32.000000"
+"hitmarker_time" "164.845245"
+"headmarker_time" "164.845245"
+"chaingun_speed" "0.100000"
+"current_airacceleration" "1.000000"
+"current_acceleration" "1.000000"
+"current_speed" "81.595833"
+"speedmodifier" "1.000000"
+"adrenaline_regentimer" "160.777954"
+"dodge_time" "107.105560"
+"saved_inputs" "8.000000"
+"lasthit_damage" "-0.000000"
+"walkframe" "2.000000"
+"attack_finished" "164.895248"
+"show_hostile" "165.645248"
+"air_finished" "185.462494"
+"dmg" "2.000000"
+"fog_density" "-1.000000"
+"fog_sky" "-1.000000"
+}
+{ // #2
+"absmin" "-1.000000 -1.000000 -1.000000"
+"absmax" "1.000000 1.000000 1.000000"
+"classname" "bodyqueue"
+"owner" "3"
+}
+{ // #3
+"absmin" "-1.000000 -1.000000 -1.000000"
+"absmax" "1.000000 1.000000 1.000000"
+"classname" "bodyqueue"
+"owner" "4"
+}
+{ // #4
+"absmin" "-1.000000 -1.000000 -1.000000"
+"absmax" "1.000000 1.000000 1.000000"
+"classname" "bodyqueue"
+"owner" "5"
+}
+{ // #5
+"absmin" "-1.000000 -1.000000 -1.000000"
+"absmax" "1.000000 1.000000 1.000000"
+"classname" "bodyqueue"
+"owner" "2"
+}
+{ // #6
+"absmin" "-17.000000 -273.000000 -1.000000"
+"absmax" "17.000000 -239.000000 57.000000"
+"origin" "0.000000 -256.000000 24.000000"
+"angles" "0.000000 90.000000 0.000000"
+"classname" "info_player_start"
+"mins" "-16.000000 -16.000000 -24.000000"
+"maxs" "16.000000 16.000000 32.000000"
+"size" "32.000000 32.000000 56.000000"
+"mangle" "0.000000 90.000000 0.000000"
+"fog_density" "-1.000000"
+"fog_density2" "-1.000000"
+"fog_sky" "-1.000000"
+"fog_sky2" "-1.000000"
+}
+{ // #7
+"absmin" "135.000000 887.000000 -73.000000"
+"absmax" "137.000000 889.000000 -71.000000"
+"origin" "136.000000 888.000000 -72.000000"
+"classname" "spawn_point"
+}
+{ // #8
+"absmin" "-41.000000 679.000000 -57.000000"
+"absmax" "-39.000000 681.000000 -55.000000"
+"origin" "-40.000000 680.000000 -56.000000"
+"classname" "spawner_controller"
+"think" "spawner_controller"
+"nextthink" "173.666473"
+}
+{ // #9
+"absmin" "-137.000000 871.000000 -73.000000"
+"absmax" "-135.000000 873.000000 -71.000000"
+"origin" "-136.000000 872.000000 -72.000000"
+"classname" "spawn_point"
+}
+{ // #10
+}
+{ // #11
+}
+{ // #12
+"modelindex" "5.000000"
+"absmin" "-147.190125 53.012161 -0.968750"
+"absmax" "-145.190125 55.012161 1.031250"
+"ltime" "156.549438"
+"movetype" "10.000000"
+"origin" "-146.190125 54.012161 0.031250"
+"angles" "239.968109 55.981110 112.555252"
+"model" "progs/smallgib.mdl"
+"think" "decay"
+"nextthink" "173.738571"
+"flags" "512.000000"
+"fadecount" "6.000000"
+}
+{ // #13
+}
+{ // #14
+"modelindex" "56.000000"
+"absmin" "49.000000 -143.000000 0.031250"
+"absmax" "111.000000 -81.000000 56.031250"
+"movetype" "6.000000"
+"origin" "80.000000 -112.000000 0.031250"
+"classname" "weapon_grenadelauncher"
+"mins" "-16.000000 -16.000000 0.000000"
+"maxs" "16.000000 16.000000 56.000000"
+"size" "32.000000 32.000000 56.000000"
+"touch" "weapon_touch"
+"use" "ItemUse"
+"think" "SUB_regen"
+"weapon" "16.000000"
+"netname" "Shogo-Kenbishi Auto-Load"
+"flags" "768.000000"
+"wad" "progs/g_grenade.mdl"
+"include" "progs/g_grenade.mdl"
+"model2" "progs/g_grenade.mdl"
+"type" "item"
+}
+{ // #15
+"modelindex" "61.000000"
+"absmin" "220.204788 633.718872 -128.968750"
+"absmax" "254.204788 667.718872 -70.968750"
+"movetype" "10.000000"
+"origin" "237.204788 650.718872 -127.968750"
+"angles" "0.000000 1161.852173 0.000000"
+"classname" "monster_hell_knight"
+"model" "progs/h_hellkn.mdl"
+"mins" "-16.000000 -16.000000 0.000000"
+"maxs" "16.000000 16.000000 56.000000"
+"size" "32.000000 32.000000 56.000000"
+"touch" "SUB_Null"
+"use" "monster_use"
+"think" "decay"
+"nextthink" "173.849228"
+"health" "-179.000000"
+"view_ofs" "0.000000 0.000000 8.000000"
+"netname" "Hell Knight"
+"enemy" "1"
+"flags" "544.000000"
+"max_health" "300.000000"
+"waterlevel" "-1.000000"
+"watertype" "-1.000000"
+"ideal_yaw" "286.000000"
+"yaw_speed" "20.000000"
+"goalentity" "1"
+"noise" "hknight/sight1.wav"
+"clip" "2.000000"
+"th_stand" "hknight_stand1"
+"th_walk" "hknight_walk1"
+"th_run" "hknight_run1"
+"th_missile" "hknight_jumpsmash"
+"th_melee" "hknight_melee"
+"th_pain" "hknight_pain"
+"th_die" "hknight_die"
+"search_time" "158.572983"
+"health_head" "80.000000"
+"health_head_max" "80.000000"
+"monstertype" "8.000000"
+"head_offset" "11.000000 3.000000 33.000000"
+"head_size" "12.000000"
+"monsterflags" "198.000000"
+"gib_threshold" "100.000000"
+"lasthit_damage" "190.000000"
+"lasthit_direction" "-0.254032 0.967165 -0.007717"
+"fadecount" "6.000000"
+"vA" "-46.503239 -538.019836 156.000000"
+"walkframe" "0.100000"
+"attack_finished" "155.572983"
+"pain_finished" "152.822998"
+"painsound_time" "141.322922"
+"show_hostile" "154.572983"
+"killstring" " was slashed to death by Heavy Cyborg
+"
+"type" "monster_hell_knight"
+}
+{ // #16
+}
+{ // #17
+}
+{ // #18
+"modelindex" "9.000000"
+"absmin" "-33.931850 359.540405 -41.496197"
+"absmax" "-31.931850 361.540405 -39.496197"
+"ltime" "163.045609"
+"movetype" "10.000000"
+"origin" "-32.931850 360.540405 -40.496197"
+"angles" "13.577946 163.335907 332.101318"
+"model" "progs/smallgib_synth.mdl"
+"think" "decay"
+"nextthink" "174.535126"
+"flags" "512.000000"
+}
+{ // #19
+"modelindex" "11.000000"
+"absmin" "-16.446566 -15.904340 -0.968750"
+"absmax" "-14.446566 -13.904340 1.031250"
+"ltime" "152.217606"
+"movetype" "10.000000"
+"origin" "-15.446566 -14.904340 0.031250"
+"angles" "240.956055 765.060974 467.663696"
+"model" "progs/synth_gib2.mdl"
+"think" "decay"
+"nextthink" "173.497345"
+"flags" "512.000000"
+"alpha" "0.200000"
+"scale" "1.000000"
+"fadecount" "3.000000"
+}
+{ // #20
+"modelindex" "9.000000"
+"absmin" "16.387323 324.253662 -6.209475"
+"absmax" "18.387323 326.253662 -4.209475"
+"ltime" "163.045609"
+"movetype" "10.000000"
+"origin" "17.387323 325.253662 -5.209475"
+"angles" "36.213409 257.484497 296.625763"
+"model" "progs/smallgib_synth.mdl"
+"think" "decay"
+"nextthink" "180.765594"
+"flags" "512.000000"
+"fadecount" "6.000000"
+}
+{ // #21
+"absmin" "-215.000000 -71.000000 0.031250"
+"absmax" "-185.000000 -41.000000 0.031250"
+"movetype" "6.000000"
+"solid" "1.000000"
+"origin" "-200.000000 -56.000000 0.031250"
+"classname" "spawn_point_item"
+"model" ""
+"use" "ItemUse"
+"think" "ItemPlace"
+"flags" "768.000000"
+"wad" ""
+"include" ""
+"model2" ""
+"type" "item"
+}
+{ // #22
+"absmin" "-215.000000 25.000000 0.031250"
+"absmax" "-185.000000 55.000000 0.031250"
+"movetype" "6.000000"
+"solid" "1.000000"
+"origin" "-200.000000 40.000000 0.031250"
+"classname" "spawn_point_item"
+"model" ""
+"use" "ItemUse"
+"think" "ItemPlace"
+"flags" "768.000000"
+"wad" ""
+"include" ""
+"model2" ""
+"type" "item"
+}
+{ // #23
+"absmin" "-215.000000 105.000000 0.031250"
+"absmax" "-185.000000 135.000000 0.031250"
+"movetype" "6.000000"
+"solid" "1.000000"
+"origin" "-200.000000 120.000000 0.031250"
+"classname" "spawn_point_item"
+"model" ""
+"use" "ItemUse"
+"think" "ItemPlace"
+"flags" "768.000000"
+"wad" ""
+"include" ""
+"model2" ""
+"type" "item"
+}
+{ // #24
+"modelindex" "63.000000"
+"absmin" "-127.000000 -175.000000 0.031250"
+"absmax" "-65.000000 -113.000000 56.031250"
+"movetype" "6.000000"
+"origin" "-96.000000 -144.000000 0.031250"
+"classname" "weapon_rocketlauncher"
+"mins" "-16.000000 -16.000000 0.000000"
+"maxs" "16.000000 16.000000 56.000000"
+"size" "32.000000 32.000000 56.000000"
+"touch" "weapon_touch"
+"use" "ItemUse"
+"think" "SUB_regen"
+"weapon" "32.000000"
+"netname" "Hiro-Enki Y.T. Prototype v2"
+"flags" "768.000000"
+"wad" "progs/g_gauss.mdl"
+"include" "progs/g_gauss.mdl"
+"model2" "progs/g_gauss.mdl"
+"type" "item"
+}
+{ // #25
+"absmin" "-1.000000 -1.000000 -1.000000"
+"absmax" "1.000000 1.000000 1.000000"
+"classname" "GrenadeHandler"
+}
+{ // #26
+}
+{ // #27
+}
+{ // #28
+}
+{ // #29
+}
+{ // #30
+}
+{ // #31
+}
+{ // #32
+"modelindex" "9.000000"
+"absmin" "179.770493 301.511627 -0.968750"
+"absmax" "181.770493 303.511627 1.031250"
+"ltime" "164.645248"
+"movetype" "10.000000"
+"origin" "180.770493 302.511627 0.031250"
+"angles" "1090.848877 944.552795 371.055511"
+"model" "progs/smallgib_synth.mdl"
+"think" "decay"
+"nextthink" "175.183838"
+"flags" "512.000000"
+}
+{ // #33
+}
+{ // #34
+}
+{ // #35
+"modelindex" "9.000000"
+"absmin" "243.781448 534.015747 -128.968750"
+"absmax" "245.781448 536.015747 -126.968750"
+"ltime" "163.045609"
+"movetype" "10.000000"
+"origin" "244.781448 535.015747 -127.968750"
+"angles" "1080.172363 1155.469604 1295.720337"
+"model" "progs/smallgib_synth.mdl"
+"think" "decay"
+"nextthink" "181.226562"
+"flags" "512.000000"
+"fadecount" "6.000000"
+}
+{ // #36
+}
+{ // #37
+}
+{ // #38
+"modelindex" "9.000000"
+"absmin" "233.038437 415.268890 -97.224678"
+"absmax" "235.038437 417.268890 -95.224678"
+"ltime" "162.053818"
+"movetype" "10.000000"
+"origin" "234.038437 416.268890 -96.224678"
+"angles" "121.038933 514.418701 118.712013"
+"model" "progs/smallgib_synth.mdl"
+"think" "decay"
+"nextthink" "179.295288"
+"flags" "512.000000"
+"fadecount" "6.000000"
+}
+{ // #39
+"modelindex" "60.000000"
+"absmin" "219.850525 176.772934 -0.968750"
+"absmax" "253.850525 210.772934 65.031250"
+"movetype" "4.000000"
+"origin" "236.850525 193.772934 24.031250"
+"velocity" "249.357376 -519.166199 156.000000"
+"angles" "0.000000 263.875580 0.000000"
+"classname" "monster_hell_knight"
+"model" "progs/hknight_headless.mdl"
+"frame" "62.000000"
+"mins" "-16.000000 -16.000000 -24.000000"
+"maxs" "16.000000 16.000000 40.000000"
+"size" "32.000000 32.000000 64.000000"
+"touch" "SUB_Null"
+"use" "monster_use"
+"think" "decay"
+"nextthink" "175.545303"
+"view_ofs" "0.000000 0.000000 25.000000"
+"netname" "Hell Knight"
+"enemy" "1"
+"flags" "544.000000"
+"max_health" "300.000000"
+"waterlevel" "-1.000000"
+"watertype" "-1.000000"
+"ideal_yaw" "269.000000"
+"yaw_speed" "20.000000"
+"goalentity" "1"
+"noise" "hknight/sight1.wav"
+"clip" "2.000000"
+"th_stand" "hknight_stand1"
+"th_walk" "hknight_walk1"
+"th_run" "hknight_run1"
+"th_missile" "hknight_jumpsmash"
+"th_melee" "hknight_melee"
+"th_pain" "hknight_pain"
+"th_die" "hknight_die"
+"search_time" "169.582245"
+"health_head" "-58.000000"
+"health_head_max" "80.000000"
+"monstertype" "8.000000"
+"head_offset" "9.000000 1.000000 29.000000"
+"head_size" "12.000000"
+"monsterflags" "220.000000"
+"gib_threshold" "100.000000"
+"lasthit_direction" "0.109356 0.992176 0.060233"
+"fadecount" "6.000000"
+"vA" "249.357376 -519.166199 156.000000"
+"walkframe" "0.100000"
+"attack_finished" "165.097748"
+"show_hostile" "165.582245"
+"killstring" " was slashed to death by Heavy Cyborg
+"
+"type" "monster_hell_knight"
+}
+{ // #40
+}
+{ // #41
+}
+{ // #42
+}
+{ // #43
+"modelindex" "9.000000"
+"absmin" "146.271530 325.307617 -7.263416"
+"absmax" "148.271530 327.307617 -5.263416"
+"ltime" "164.645248"
+"movetype" "10.000000"
+"origin" "147.271530 326.307617 -6.263416"
+"angles" "245.991577 743.533020 389.607941"
+"model" "progs/smallgib_synth.mdl"
+"think" "decay"
+"nextthink" "173.857544"
+"flags" "512.000000"
+}
+{ // #44
+"modelindex" "5.000000"
+"absmin" "-107.669075 162.994263 -0.968750"
+"absmax" "-105.669075 164.994263 1.031250"
+"ltime" "156.549438"
+"movetype" "10.000000"
+"origin" "-106.669075 163.994263 0.031250"
+"angles" "339.005096 491.468719 439.974274"
+"model" "progs/smallgib.mdl"
+"think" "decay"
+"nextthink" "175.353714"
+"flags" "512.000000"
+"fadecount" "6.000000"
+}
+{ // #45
+}
+{ // #46
+"modelindex" "10.000000"
+"absmin" "97.243523 816.340454 -128.968750"
+"absmax" "99.243523 818.340454 -126.968750"
+"ltime" "152.217606"
+"movetype" "10.000000"
+"origin" "98.243523 817.340454 -127.968750"
+"angles" "12.279096 1817.839355 142.158920"
+"model" "progs/synth_gib1.mdl"
+"think" "decay"
+"nextthink" "173.864288"
+"flags" "512.000000"
+"scale" "1.000000"
+"fadecount" "6.000000"
+}
+{ // #47
+}
+{ // #48
+"modelindex" "9.000000"
+"absmin" "167.141220 324.153961 -6.109768"
+"absmax" "169.141220 326.153961 -4.109768"
+"ltime" "162.053818"
+"movetype" "10.000000"
+"origin" "168.141220 325.153961 -5.109768"
+"angles" "100.967209 215.796722 380.952881"
+"model" "progs/smallgib_synth.mdl"
+"think" "decay"
+"nextthink" "179.569183"
+"flags" "512.000000"
+"fadecount" "6.000000"
+}
+{ // #49
+}
+{ // #50
+"modelindex" "60.000000"
+"absmin" "69.871140 357.887146 -39.842945"
+"absmax" "103.871140 391.887146 26.157055"
+"movetype" "4.000000"
+"origin" "86.871140 374.887146 -14.842945"
+"velocity" "251.707382 -503.357605 0.000000"
+"angles" "0.000000 210.567169 0.000000"
+"classname" "monster_hell_knight"
+"model" "progs/hknight_headless.mdl"
+"frame" "53.000000"
+"mins" "-16.000000 -16.000000 -24.000000"
+"maxs" "16.000000 16.000000 40.000000"
+"size" "32.000000 32.000000 64.000000"
+"touch" "SUB_Null"
+"use" "monster_use"
+"think" "decay"
+"nextthink" "173.553909"
+"chain" "39"
+"view_ofs" "0.000000 0.000000 25.000000"
+"netname" "Hell Knight"
+"enemy" "1"
+"flags" "544.000000"
+"max_health" "300.000000"
+"waterlevel" "-1.000000"
+"watertype" "-1.000000"
+"ideal_yaw" "215.000000"
+"yaw_speed" "20.000000"
+"goalentity" "1"
+"noise" "hknight/sight1.wav"
+"clip" "2.000000"
+"alpha" "0.200000"
+"th_stand" "hknight_stand1"
+"th_walk" "hknight_walk1"
+"th_run" "hknight_run1"
+"th_missile" "hknight_jumpsmash"
+"th_melee" "hknight_melee"
+"th_pain" "hknight_pain"
+"th_die" "hknight_die"
+"search_time" "167.037994"
+"health_head" "-58.000000"
+"health_head_max" "80.000000"
+"monstertype" "8.000000"
+"head_offset" "9.000000 1.000000 29.000000"
+"head_size" "12.000000"
+"monsterflags" "220.000000"
+"gib_threshold" "100.000000"
+"lasthit_direction" "0.546784 0.597617 -0.586414"
+"fadecount" "3.000000"
+"vA" "251.707382 -503.357605 156.000000"
+"walkframe" "0.100000"
+"attack_finished" "161.270477"
+"painsound_time" "157.862961"
+"show_hostile" "163.037994"
+"killstring" " was slashed to death by Heavy Cyborg
+"
+"type" "monster_hell_knight"
+}
+{ // #51
+}
+{ // #52
+"modelindex" "5.000000"
+"absmin" "-99.240303 69.914871 -0.968750"
+"absmax" "-97.240303 71.914871 1.031250"
+"ltime" "156.549438"
+"movetype" "10.000000"
+"origin" "-98.240303 70.914871 0.031250"
+"angles" "389.967010 23.706043 11.556430"
+"model" "progs/smallgib.mdl"
+"think" "decay"
+"nextthink" "177.206741"
+"flags" "512.000000"
+"fadecount" "6.000000"
+}
+{ // #53
+"modelindex" "9.000000"
+"absmin" "127.783813 397.622528 -79.578323"
+"absmax" "129.783813 399.622528 -77.578323"
+"ltime" "162.053818"
+"movetype" "10.000000"
+"origin" "128.783813 398.622528 -78.578323"
+"angles" "456.678375 195.818756 180.087387"
+"model" "progs/smallgib_synth.mdl"
+"think" "decay"
+"nextthink" "182.759949"
+"flags" "512.000000"
+"fadecount" "6.000000"
+}
+{ // #54
+}
+{ // #55
+}
+{ // #56
+}
+{ // #57
+}
+{ // #58
+"modelindex" "60.000000"
+"absmin" "29.216461 380.994812 -62.950611"
+"absmax" "63.216461 414.994812 3.049389"
+"movetype" "4.000000"
+"origin" "46.216461 397.994812 -37.950611"
+"velocity" "-23.678026 -211.193024 211.193008"
+"angles" "0.000000 265.940094 0.000000"
+"classname" "monster_hell_knight"
+"model" "progs/hknight_headless.mdl"
+"frame" "62.000000"
+"mins" "-16.000000 -16.000000 -24.000000"
+"maxs" "16.000000 16.000000 40.000000"
+"size" "32.000000 32.000000 64.000000"
+"touch" "SUB_Null"
+"use" "monster_use"
+"think" "decay"
+"nextthink" "173.945663"
+"chain" "50"
+"view_ofs" "0.000000 0.000000 25.000000"
+"netname" "Hell Knight"
+"enemy" "1"
+"flags" "544.000000"
+"max_health" "300.000000"
+"waterlevel" "-1.000000"
+"watertype" "-1.000000"
+"ideal_yaw" "270.000000"
+"yaw_speed" "20.000000"
+"goalentity" "1"
+"noise" "hknight/sight1.wav"
+"clip" "2.000000"
+"th_stand" "hknight_stand1"
+"th_walk" "hknight_walk1"
+"th_run" "hknight_run1"
+"th_missile" "hknight_jumpsmash"
+"th_melee" "hknight_melee"
+"th_pain" "hknight_pain"
+"th_die" "hknight_die"
+"search_time" "168.015198"
+"health_head" "-50.000000"
+"health_head_max" "80.000000"
+"monstertype" "8.000000"
+"head_offset" "9.000000 1.000000 29.000000"
+"head_size" "12.000000"
+"monsterflags" "220.000000"
+"gib_threshold" "100.000000"
+"lasthit_direction" "-0.066135 0.934420 -0.349979"
+"fadecount" "6.000000"
+"vA" "-23.678026 -547.922913 156.000000"
+"walkframe" "0.100000"
+"attack_finished" "162.777100"
+"painsound_time" "158.765167"
+"show_hostile" "164.015198"
+"killstring" " was slashed to death by Heavy Cyborg
+"
+"type" "monster_hell_knight"
+}
+{ // #59
+}
+{ // #60
+"modelindex" "9.000000"
+"absmin" "-57.189575 248.234055 -0.968750"
+"absmax" "-55.189575 250.234055 1.031250"
+"ltime" "163.045609"
+"movetype" "10.000000"
+"origin" "-56.189575 249.234055 0.031250"
+"angles" "833.272705 673.039001 574.776611"
+"model" "progs/smallgib_synth.mdl"
+"think" "decay"
+"nextthink" "181.864380"
+"flags" "512.000000"
+"fadecount" "6.000000"
+}
+{ // #61
+}
+{ // #62
+}
+{ // #63
+}
+{ // #64
+}
+{ // #65
+"modelindex" "9.000000"
+"absmin" "165.184006 70.978676 -0.968750"
+"absmax" "167.184006 72.978676 1.031250"
+"ltime" "164.645248"
+"movetype" "10.000000"
+"origin" "166.184006 71.978676 0.031250"
+"angles" "1239.553955 1269.084229 1320.462769"
+"model" "progs/smallgib_synth.mdl"
+"think" "decay"
+"nextthink" "181.761444"
+"flags" "512.000000"
+"fadecount" "6.000000"
+}
+{ // #66
+}
+{ // #67
+"modelindex" "5.000000"
+"absmin" "-156.928329 10.169801 -0.968750"
+"absmax" "-154.928329 12.169801 1.031250"
+"ltime" "156.549438"
+"movetype" "10.000000"
+"origin" "-155.928329 11.169801 0.031250"
+"angles" "179.611633 357.204865 49.684116"
+"model" "progs/smallgib.mdl"
+"think" "decay"
+"nextthink" "176.471420"
+"flags" "512.000000"
+"fadecount" "6.000000"
+}
+{ // #68
+}
+{ // #69
+}
+{ // #70
+}
+{ // #71
+}
+{ // #72
+"modelindex" "9.000000"
+"absmin" "207.413605 591.573181 -128.968750"
+"absmax" "209.413605 593.573181 -126.968750"
+"ltime" "162.053818"
+"movetype" "10.000000"
+"origin" "208.413605 592.573181 -127.968750"
+"angles" "398.517395 1297.222534 1405.277588"
+"model" "progs/smallgib_synth.mdl"
+"think" "decay"
+"nextthink" "182.622925"
+"flags" "512.000000"
+"fadecount" "6.000000"
+}
+{ // #73
+"modelindex" "9.000000"
+"absmin" "226.230072 593.117737 -128.968750"
+"absmax" "228.230072 595.117737 -126.968750"
+"ltime" "162.053818"
+"movetype" "10.000000"
+"origin" "227.230072 594.117737 -127.968750"
+"angles" "634.400818 1487.035278 364.381958"
+"model" "progs/smallgib_synth.mdl"
+"think" "decay"
+"nextthink" "179.362579"
+"flags" "512.000000"
+"fadecount" "6.000000"
+}
+{ // #74
+}
+{ // #75
+}
+{ // #76
+}
+{ // #77
+}
+{ // #78
+}
+{ // #79
+"modelindex" "5.000000"
+"absmin" "-152.784531 140.448441 -0.968750"
+"absmax" "-150.784531 142.448441 1.031250"
+"ltime" "156.549438"
+"movetype" "10.000000"
+"origin" "-151.784531 141.448441 0.031250"
+"angles" "179.132126 450.316193 271.835785"
+"model" "progs/smallgib.mdl"
+"think" "decay"
+"nextthink" "174.987350"
+"flags" "512.000000"
+"fadecount" "6.000000"
+}
+{ // #80
+}
+{ // #81
+}
+{ // #82
+"modelindex" "9.000000"
+"absmin" "247.562027 88.764778 -0.968750"
+"absmax" "249.562027 90.764778 1.031250"
+"ltime" "164.645248"
+"movetype" "10.000000"
+"origin" "248.562027 89.764778 0.031250"
+"angles" "48.544342 1108.736572 1004.592712"
+"model" "progs/smallgib_synth.mdl"
+"think" "decay"
+"nextthink" "183.087891"
+"flags" "512.000000"
+"fadecount" "6.000000"
+}
+{ // #83
+}
+{ // #84
+"modelindex" "9.000000"
+"absmin" "91.939445 436.161774 -118.117569"
+"absmax" "93.939445 438.161774 -116.117569"
+"ltime" "163.045609"
+"movetype" "10.000000"
+"origin" "92.939445 437.161774 -117.117569"
+"angles" "531.659973 590.878052 791.025940"
+"model" "progs/smallgib_synth.mdl"
+"think" "decay"
+"nextthink" "174.696564"
+"flags" "512.000000"
+}
+{ // #85
+"modelindex" "9.000000"
+"absmin" "244.730804 135.615845 -0.968750"
+"absmax" "246.730804 137.615845 1.031250"
+"ltime" "164.645248"
+"movetype" "10.000000"
+"origin" "245.730804 136.615845 0.031250"
+"angles" "162.390015 985.865967 814.638855"
+"model" "progs/smallgib_synth.mdl"
+"think" "decay"
+"nextthink" "174.990356"
+"flags" "512.000000"
+}
+{ // #86
+}
+{ // #87
+"modelindex" "10.000000"
+"absmin" "138.089294 -61.457436 -0.968750"
+"absmax" "140.089294 -59.457436 1.031250"
+"ltime" "153.849228"
+"movetype" "10.000000"
+"origin" "139.089294 -60.457436 0.031250"
+"angles" "394.321716 191.894699 462.714478"
+"model" "progs/synth_gib1.mdl"
+"think" "decay"
+"nextthink" "173.524200"
+"flags" "512.000000"
+"alpha" "0.200000"
+"scale" "1.000000"
+"fadecount" "3.000000"
+}
+{ // #88
+}
+// 89 edicts

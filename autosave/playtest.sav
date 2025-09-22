@@ -1,0 +1,1244 @@
+5
+playtest______________kills:_48/__0____
+4097.000000
+100.000000
+0.000000
+0.000000
+50.000000
+0.000000
+0.000000
+1.000000
+0.000000
+0.000000
+0.000000
+0.000000
+0.000000
+0.000000
+0.000000
+0.000000
+1
+playtest
+150.188810
+m
+mmnmmommommnonmmonqnmmo
+abcdefghijklmnopqrstuvwxyzyxwvutsrqponmlkjihgfedcba
+mmmmmaaaaammmmmaaaaaabcdefgabcdefg
+mamamamamama
+jklmnopqrstuvwxyzyxwvutsrqponmlkj
+nmonqnmomnmomomno
+mmmaaaabcdefgmmmmaaaammmaamm
+mmmaaammmaaammmabcdefaaaammmmabcdefmmmaaaa
+aaaaaaaazzzzzzzz
+mmamammmmammamamaaamammma
+abcdefghijklmnopqrrqponmlkjihgfedcba
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+a
+{
+"self" "1"
+"other" "0"
+"world" "0"
+"time" "150.174820"
+"frametime" "0.013994"
+"force_retouch" "0.000000"
+"mapname" "playtest"
+"deathmatch" "0.000000"
+"coop" "0.000000"
+"teamplay" "0.000000"
+"serverflags" "0.000000"
+"total_secrets" "0.000000"
+"total_monsters" "0.000000"
+"found_secrets" "0.000000"
+"killed_monsters" "48.000000"
+"parm1" "4097.000000"
+"parm2" "100.000000"
+"parm3" "0.000000"
+"parm4" "0.000000"
+"parm5" "50.000000"
+"parm6" "0.000000"
+"parm7" "0.000000"
+"parm8" "1.000000"
+"parm9" "0.000000"
+"parm10" "0.000000"
+"parm11" "0.000000"
+"parm12" "0.000000"
+"parm13" "0.000000"
+"parm14" "0.000000"
+"parm15" "0.000000"
+"parm16" "0.000000"
+"trace_allsolid" "0.000000"
+"trace_startsolid" "0.000000"
+"trace_fraction" "0.012292"
+"trace_plane_dist" "16.000000"
+"trace_ent" "0"
+"trace_inopen" "1.000000"
+"trace_inwater" "0.000000"
+"msg_entity" "0"
+"movedist" "12.000000"
+"gameover" "0.000000"
+"string_null" ""
+"newmis" "94"
+"activator" "1"
+"damage_attacker" "1"
+"framecount" "12627.000000"
+"skill" "1.000000"
+"wind_ent" "0"
+"multi_head" "0"
+"armorstats.body_resistance" "0.100000"
+"armorstats.body_mitigation" "0.000000"
+"armorstats.head_resistance" "0.000000"
+"armorstats.head_mitigation" "0.000000"
+"armorstats.explosives_resistance" "0.000000"
+"grenade_handler" "21"
+"enemy_vis" "1.000000"
+"enemy_infront" "1.000000"
+"enemy_range" "1.000000"
+"enemy_yaw" "36.000000"
+"sight_entity" "48"
+"sight_entity_time" "124.688194"
+"lastspawn" "0"
+"bodyqueue_head" "2"
+"modelindex_eyes" "6.000000"
+"modelindex_player" "5.000000"
+"intermission_running" "0.000000"
+"intermission_exittime" "0.000000"
+"nextmap" ""
+"s" "0"
+"keyType" "Key"
+"coop_time" "0.000000"
+"intermission" "0.000000"
+"inter_text" ""
+"trace_debug" "0.000000"
+"skill_head" "0"
+"curTgt" ""
+"trig_cdtrack" "0.000000"
+"le1" "0"
+"le2" "0"
+"lightning_end" "0.000000"
+"hknight_type" "0.000000"
+"wave_number" "3.000000"
+"wave_budget" "24.000000"
+"wave_budget_spent" "25.000000"
+"spawn_cursor" "8"
+"grid_index" "1.000000"
+"reward_wave_internal" "2.000000"
+"next_spawn_point_item" "0"
+"should_rewards_spawn" "0.000000"
+"was_reward_collected" "1.000000"
+"key_wave_internal" "5.000000"
+"max_keys_to_spawn" "3.000000"
+"keys_spawned" "0.000000"
+"should_key_spawn" "0.000000"
+"was_key_collected" "0.000000"
+"countdown_timer" "0.000000"
+"player_ref" "1"
+"has_initial_weapon" "1.000000"
+}
+{ // #0
+"modelindex" "1.000000"
+"movetype" "7.000000"
+"solid" "4.000000"
+"classname" "worldspawn"
+"model" "maps/playtest.bsp"
+"wad" "D:\prawl96\ad\prawl96.wad"
+"include" "D:\prawl96\ad\prawl96.wad"
+"model2" "D:\prawl96\ad\prawl96.wad"
+}
+{ // #1
+"modelindex" "5.000000"
+"absmin" "354.021057 15.031250 312.826660"
+"absmax" "388.021057 49.031250 370.826660"
+"movetype" "3.000000"
+"solid" "3.000000"
+"origin" "371.021057 32.031250 337.826660"
+"oldorigin" "370.877075 34.484013 338.317261"
+"velocity" "10.289009 0.000000 -35.059006"
+"angles" "-4.546509 -40.847168 8.000000"
+"shakeangle" "0.445833 -0.263162 0.037193"
+"shakevelocity" "2.303668 -1.108720 -0.453937"
+"classname" "player"
+"model" "progs/player.mdl"
+"frame" "7.000000"
+"mins" "-16.000000 -16.000000 -24.000000"
+"maxs" "16.000000 16.000000 32.000000"
+"size" "32.000000 32.000000 56.000000"
+"think" "player_run"
+"thinkA" "trailPlayer"
+"nextthinkA" "150.265930"
+"nextthink" "150.251068"
+"health" "154.000000"
+"weapon" "1.000000"
+"weaponmodel" "progs/v_pistol.mdl"
+"weaponframe" "10.000000"
+"currentammo" "182.000000"
+"ammo_shells" "40.000000"
+"ammo_nails" "182.000000"
+"items" "12805.000000"
+"takedamage" "2.000000"
+"view_ofs" "0.000000 0.000000 22.000000"
+"v_angle" "13.639526 -40.847168 0.000000"
+"netname" "player"
+"flags" "4104.000000"
+"colormap" "1.000000"
+"team" "1.000000"
+"max_health" "100.000000"
+"armorvalue" "29.000000"
+"watertype" "-1.000000"
+"dmg_inflictor" "151"
+"phys_speed" "320.000000"
+"phys_friction" "8.000000"
+"phys_gravity" "0.450000"
+"phys_acceleration" "1.000000"
+"phys_airacceleration" "1.000000"
+"phys_airfriction" "0.100000"
+"player_inputs" "1.000000"
+"entity_type" "1.000000"
+"wallrun" "5.000000"
+"wall_normal" "0.000000 1.000000 0.000000"
+"viewmodeloffset_angles" "-0.000000 0.000000 -0.000000"
+"adrenaline" "1.000000"
+"clip" "1.000000"
+"info_hp_max" "100.000000"
+"info_head_max" "20.000000"
+"th_pain" "player_pain"
+"th_die" "PlayerDie"
+"trail1" "369.434631 101.950745 332.478149"
+"trail2" "356.247803 202.092484 275.711853"
+"trail3" "207.535629 298.052826 228.549576"
+"trail4" "90.632111 264.289673 194.986130"
+"trail_time" "135.321075"
+"info_stay_time" "72000.000000"
+"info_trace_time" "150.424820"
+"overheal_decay" "150.547791"
+"pistol_finished" "143.900650"
+"stopmelee_finished" "33.074799"
+"slide_time" "149.187408"
+"laststep" "1.000000"
+"jump_timer" "149.768997"
+"crouch_timer" "149.283310"
+"footstep_timer" "150.368835"
+"quickmelee_model" "progs/v_pistol.mdl"
+"quickmelee_weapon" "1.000000"
+"lastweapon" "4.000000"
+"hitmarker_time" "143.800644"
+"headmarker_time" "143.800644"
+"chaingun_speed" "0.100000"
+"current_airacceleration" "1.000000"
+"current_acceleration" "1.000000"
+"current_speed" "332.202209"
+"speedmodifier" "1.000000"
+"adrenaline_regentimer" "125.984978"
+"dodge_time" "133.307404"
+"saved_inputs" "1.000000"
+"walkframe" "2.000000"
+"attack_finished" "143.850647"
+"show_hostile" "144.600647"
+"jump_flag" "-35.059006"
+"svflags" "-35.059006"
+"air_finished" "162.174820"
+"dmg" "2.000000"
+"fog_density" "-1.000000"
+"fog_sky" "-1.000000"
+}
+{ // #2
+"absmin" "-1.000000 -1.000000 -1.000000"
+"absmax" "1.000000 1.000000 1.000000"
+"classname" "bodyqueue"
+"owner" "3"
+}
+{ // #3
+"absmin" "-1.000000 -1.000000 -1.000000"
+"absmax" "1.000000 1.000000 1.000000"
+"classname" "bodyqueue"
+"owner" "4"
+}
+{ // #4
+"absmin" "-1.000000 -1.000000 -1.000000"
+"absmax" "1.000000 1.000000 1.000000"
+"classname" "bodyqueue"
+"owner" "5"
+}
+{ // #5
+"absmin" "-1.000000 -1.000000 -1.000000"
+"absmax" "1.000000 1.000000 1.000000"
+"classname" "bodyqueue"
+"owner" "2"
+}
+{ // #6
+"absmin" "-561.000000 -161.000000 -1.000000"
+"absmax" "-527.000000 -127.000000 57.000000"
+"origin" "-544.000000 -144.000000 24.000000"
+"classname" "info_player_start"
+"mins" "-16.000000 -16.000000 -24.000000"
+"maxs" "16.000000 16.000000 32.000000"
+"size" "32.000000 32.000000 56.000000"
+"fog_density" "-1.000000"
+"fog_density2" "-1.000000"
+"fog_sky" "-1.000000"
+"fog_sky2" "-1.000000"
+}
+{ // #7
+"absmin" "-569.000000 215.000000 183.000000"
+"absmax" "-567.000000 217.000000 185.000000"
+"origin" "-568.000000 216.000000 184.000000"
+"classname" "spawner_controller"
+"think" "spawner_controller"
+"nextthink" "150.358231"
+}
+{ // #8
+"absmin" "-497.000000 -801.000000 31.000000"
+"absmax" "-495.000000 -799.000000 33.000000"
+"origin" "-496.000000 -800.000000 32.000000"
+"classname" "spawn_point"
+}
+{ // #9
+"absmin" "175.000000 159.000000 31.000000"
+"absmax" "177.000000 161.000000 33.000000"
+"origin" "176.000000 160.000000 32.000000"
+"classname" "spawn_point"
+}
+{ // #10
+}
+{ // #11
+"absmin" "1.000000 161.000000 144.031250"
+"absmax" "31.000000 191.000000 144.031250"
+"movetype" "6.000000"
+"solid" "1.000000"
+"origin" "16.000000 176.000000 144.031250"
+"classname" "spawn_point_item"
+"model" ""
+"use" "ItemUse"
+"think" "ItemPlace"
+"flags" "768.000000"
+"type" "item"
+}
+{ // #12
+"absmin" "-287.000000 -127.000000 0.031250"
+"absmax" "-257.000000 -97.000000 0.031250"
+"movetype" "6.000000"
+"solid" "1.000000"
+"origin" "-272.000000 -112.000000 0.031250"
+"classname" "spawn_point_item"
+"model" ""
+"use" "ItemUse"
+"think" "ItemPlace"
+"flags" "768.000000"
+"type" "item"
+}
+{ // #13
+"absmin" "15.000000 -113.000000 143.000000"
+"absmax" "17.000000 -111.000000 145.000000"
+"origin" "16.000000 -112.000000 144.000000"
+"classname" "spawn_point_key"
+}
+{ // #14
+"absmin" "543.000000 -865.000000 175.000000"
+"absmax" "545.000000 -863.000000 177.000000"
+"origin" "544.000000 -864.000000 176.000000"
+"classname" "spawn_point"
+}
+{ // #15
+"absmin" "511.000000 -769.000000 143.000000"
+"absmax" "641.000000 -703.000000 161.000000"
+"solid" "1.000000"
+"classname" "trigger_monsterjump"
+"mins" "512.000000 -768.000000 144.000000"
+"maxs" "640.000000 -704.000000 160.000000"
+"size" "128.000000 64.000000 16.000000"
+"touch" "trigger_monsterjump_touch"
+"movedir" "-0.000000 1.000000 -0.000000"
+"speed" "200.000000"
+"attack_finished" "63.243298"
+"height" "200.000000"
+"distance" "0.500000"
+"dmgtime" "63.243298"
+}
+{ // #16
+"absmin" "411.117737 -836.882263 143.000000"
+"absmax" "548.882263 -699.117737 161.000000"
+"solid" "1.000000"
+"classname" "trigger_monsterjump"
+"mins" "412.117737 -835.882263 144.000000"
+"maxs" "547.882263 -700.117737 160.000000"
+"size" "135.764526 135.764526 16.000000"
+"touch" "trigger_monsterjump_touch"
+"movedir" "-0.707107 0.707107 -0.000000"
+"speed" "200.000000"
+"attack_finished" "114.844994"
+"height" "200.000000"
+"distance" "0.500000"
+"dmgtime" "114.844994"
+}
+{ // #17
+"modelindex" "98.000000"
+"absmin" "465.000000 -431.000000 64.031250"
+"absmax" "527.000000 -369.000000 120.031250"
+"movetype" "6.000000"
+"solid" "1.000000"
+"origin" "496.000000 -400.000000 64.031250"
+"classname" "weapon_rocketlauncher"
+"model" "progs/g_gauss.mdl"
+"mins" "-16.000000 -16.000000 0.000000"
+"maxs" "16.000000 16.000000 56.000000"
+"size" "32.000000 32.000000 56.000000"
+"touch" "weapon_touch"
+"use" "ItemUse"
+"think" "ItemPlace"
+"weapon" "32.000000"
+"netname" "Hiro-Enki Y.T. Prototype v2"
+"flags" "768.000000"
+"wad" "progs/g_gauss.mdl"
+"include" "progs/g_gauss.mdl"
+"model2" "progs/g_gauss.mdl"
+"wait" "55.000000"
+"count" "9999.000000"
+"type" "item"
+}
+{ // #18
+"modelindex" "103.000000"
+"absmin" "513.000000 -431.000000 64.031250"
+"absmax" "575.000000 -369.000000 120.031250"
+"movetype" "6.000000"
+"solid" "1.000000"
+"origin" "528.000000 -416.000000 64.031250"
+"classname" "item_rockets"
+"model" "progs/ammo/rockets.mdl"
+"frame" "4.000000"
+"maxs" "32.000000 32.000000 56.000000"
+"size" "32.000000 32.000000 56.000000"
+"touch" "ammo_touch"
+"use" "ItemUse"
+"think" "ItemPlace"
+"weapon" "3.000000"
+"netname" "grenades"
+"flags" "768.000000"
+"wad" "progs/ammo/rockets.mdl"
+"include" "progs/ammo/rockets.mdl"
+"model2" "progs/ammo/rockets.mdl"
+"fB" "2.000000"
+"fC" "4.000000"
+"wait" "55.000000"
+"aflag" "2.000000"
+"count" "9999.000000"
+"extra_maxs" "32.000000 32.000000 56.000000"
+"type" "item"
+}
+{ // #19
+"modelindex" "4.000000"
+"absmin" "319.000000 -961.000000 567.000000"
+"absmax" "337.000000 321.000000 1145.000000"
+"ltime" "5.780000"
+"movetype" "7.000000"
+"solid" "4.000000"
+"origin" "0.000000 0.000000 568.000000"
+"classname" "func_door"
+"model" "*3"
+"frame" "1.000000"
+"mins" "320.000000 -960.000000 0.000000"
+"maxs" "336.000000 320.000000 576.000000"
+"size" "16.000000 1280.000000 576.000000"
+"touch" "SUB_Null"
+"use" "door_use"
+"think" "door_go_down"
+"blocked" "door_blocked"
+"nextthink" "4.780000"
+"items" "131072.000000"
+"enemy" "19"
+"spawnflags" "16.000000"
+"owner" "19"
+"movedir" "0.000000 0.000000 1.000000"
+"noise1" "misc/null.wav"
+"noise2" "misc/null.wav"
+"noise3" "doors/medtry.wav"
+"speed" "100.000000"
+"sprawlflags" "1.000000"
+"attack_finished" "6.508129"
+"wait" "-1.000000"
+"noise4" "doors/meduse.wav"
+"dmg" "2.000000"
+"think1" "door_hit_top"
+"finaldest" "0.000000 0.000000 568.000000"
+"rmovedir" "0.000000 0.000000 568.000000"
+"lip" "8.000000"
+"pos2" "0.000000 0.000000 568.000000"
+"distance" "568.000000"
+"lock" "door_lock"
+"speed2" "100.000000"
+}
+{ // #20
+"modelindex" "110.000000"
+"absmin" "-143.000000 -527.000000 0.031250"
+"absmax" "-81.000000 -465.000000 56.031250"
+"movetype" "6.000000"
+"origin" "-112.000000 -496.000000 24.031250"
+"classname" "item_key1"
+"mins" "-16.000000 -16.000000 -24.000000"
+"maxs" "16.000000 16.000000 32.000000"
+"size" "32.000000 32.000000 56.000000"
+"touch" "key_touch"
+"use" "ItemUse"
+"think" "ItemPlace"
+"items" "131072.000000"
+"netname" "silver key"
+"flags" "768.000000"
+"noise" "misc/medkey.wav"
+"wad" "progs/w_s_key.mdl"
+"include" "progs/w_s_key.mdl"
+"model2" "progs/w_s_key.mdl"
+"type" "item"
+}
+{ // #21
+"absmin" "-1.000000 -1.000000 -1.000000"
+"absmax" "1.000000 1.000000 1.000000"
+"classname" "GrenadeHandler"
+}
+{ // #22
+}
+{ // #23
+"absmin" "-465.000000 -833.000000 31.000000"
+"absmax" "-463.000000 -831.000000 33.000000"
+"origin" "-464.000000 -832.000000 32.000000"
+}
+{ // #24
+}
+{ // #25
+"absmin" "-465.000000 -769.000000 31.000000"
+"absmax" "-463.000000 -767.000000 33.000000"
+"origin" "-464.000000 -768.000000 32.000000"
+}
+{ // #26
+"absmin" "-529.000000 -769.000000 31.000000"
+"absmax" "-527.000000 -767.000000 33.000000"
+"origin" "-528.000000 -768.000000 32.000000"
+}
+{ // #27
+"absmin" "207.000000 127.000000 31.000000"
+"absmax" "209.000000 129.000000 33.000000"
+"origin" "208.000000 128.000000 32.000000"
+}
+{ // #28
+}
+{ // #29
+"absmin" "207.000000 191.000000 31.000000"
+"absmax" "209.000000 193.000000 33.000000"
+"origin" "208.000000 192.000000 32.000000"
+}
+{ // #30
+"absmin" "511.000000 -833.000000 175.000000"
+"absmax" "513.000000 -831.000000 177.000000"
+"origin" "512.000000 -832.000000 176.000000"
+}
+{ // #31
+"absmin" "575.000000 -897.000000 175.000000"
+"absmax" "577.000000 -895.000000 177.000000"
+"origin" "576.000000 -896.000000 176.000000"
+}
+{ // #32
+"absmin" "-465.000000 -833.000000 31.000000"
+"absmax" "-463.000000 -831.000000 33.000000"
+"origin" "-464.000000 -832.000000 32.000000"
+}
+{ // #33
+}
+{ // #34
+}
+{ // #35
+}
+{ // #36
+"absmin" "207.000000 127.000000 31.000000"
+"absmax" "209.000000 129.000000 33.000000"
+"origin" "208.000000 128.000000 32.000000"
+}
+{ // #37
+"absmin" "575.000000 -833.000000 175.000000"
+"absmax" "577.000000 -831.000000 177.000000"
+"origin" "576.000000 -832.000000 176.000000"
+}
+{ // #38
+}
+{ // #39
+}
+{ // #40
+"modelindex" "8.000000"
+"absmin" "-92.639984 -293.261505 -0.968750"
+"absmax" "-90.639984 -291.261505 1.031250"
+"ltime" "143.600647"
+"movetype" "10.000000"
+"origin" "-91.639984 -292.261505 0.031250"
+"angles" "521.218872 286.246307 456.150299"
+"model" "progs/smallgib.mdl"
+"think" "decay"
+"nextthink" "155.549759"
+"flags" "512.000000"
+}
+{ // #41
+}
+{ // #42
+}
+{ // #43
+"absmin" "-465.000000 -833.000000 31.000000"
+"absmax" "-463.000000 -831.000000 33.000000"
+"origin" "-464.000000 -832.000000 32.000000"
+}
+{ // #44
+"modelindex" "8.000000"
+"absmin" "159.931519 135.408310 -0.968750"
+"absmax" "161.931519 137.408310 1.031250"
+"ltime" "134.443253"
+"movetype" "10.000000"
+"origin" "160.931519 136.408310 0.031250"
+"angles" "187.356339 500.763885 491.022827"
+"model" "progs/smallgib.mdl"
+"think" "decay"
+"nextthink" "155.224152"
+"flags" "512.000000"
+"fadecount" "6.000000"
+}
+{ // #45
+"modelindex" "9.000000"
+"absmin" "-298.897705 48.721710 -0.968750"
+"absmax" "-296.897705 50.721710 1.031250"
+"ltime" "137.395905"
+"movetype" "10.000000"
+"origin" "-297.897705 49.721710 0.031250"
+"angles" "63.246628 498.478058 211.141861"
+"model" "progs/gib1.mdl"
+"think" "decay"
+"nextthink" "154.977798"
+"flags" "512.000000"
+"scale" "1.000000"
+"fadecount" "6.000000"
+}
+{ // #46
+}
+{ // #47
+}
+{ // #48
+"modelindex" "58.000000"
+"absmin" "38.106861 40.907406 -0.968750"
+"absmax" "72.106857 74.907410 57.031250"
+"movetype" "10.000000"
+"origin" "55.106861 57.907406 0.031250"
+"angles" "0.000000 277.176117 0.000000"
+"classname" "monster_army"
+"model" "progs/h_guard.mdl"
+"mins" "-16.000000 -16.000000 0.000000"
+"maxs" "16.000000 16.000000 56.000000"
+"size" "32.000000 32.000000 56.000000"
+"touch" "SUB_Null"
+"use" "monster_use"
+"think" "decay"
+"nextthink" "157.395905"
+"health" "-5.000000"
+"chain" "10"
+"view_ofs" "0.000000 0.000000 8.000000"
+"netname" "Grunt"
+"enemy" "1"
+"flags" "544.000000"
+"max_health" "100.000000"
+"waterlevel" "-1.000000"
+"watertype" "-1.000000"
+"ideal_yaw" "76.000000"
+"yaw_speed" "20.000000"
+"goalentity" "1"
+"noise" "soldier/sight1.wav"
+"clip" "2.000000"
+"th_stand" "army_stand1"
+"th_walk" "army_walk1"
+"th_run" "army_run1"
+"th_missile" "army_atk1"
+"th_pain" "army_pain"
+"th_die" "army_die"
+"search_time" "140.622940"
+"health_head" "-80.000000"
+"health_head_max" "20.000000"
+"head_offset" "2.000000 -1.000000 14.000000"
+"head_size" "12.000000"
+"monsterflags" "14.000000"
+"gib_threshold" "75.000000"
+"lasthit_damage" "100.000000"
+"lasthit_direction" "-0.550451 -0.832766 -0.059192"
+"fadecount" "6.000000"
+"walkframe" "0.100000"
+"attack_finished" "137.305420"
+"pain_finished" "138.188049"
+"painsound_time" "138.088043"
+"show_hostile" "136.622940"
+"killstring" " was shot by Junta's MP
+"
+"type" "monster_army"
+}
+{ // #49
+"absmin" "575.000000 -833.000000 175.000000"
+"absmax" "577.000000 -831.000000 177.000000"
+"origin" "576.000000 -832.000000 176.000000"
+}
+{ // #50
+}
+{ // #51
+}
+{ // #52
+}
+{ // #53
+"absmin" "207.000000 191.000000 31.000000"
+"absmax" "209.000000 193.000000 33.000000"
+"origin" "208.000000 192.000000 32.000000"
+}
+{ // #54
+"absmin" "207.000000 127.000000 31.000000"
+"absmax" "209.000000 129.000000 33.000000"
+"origin" "208.000000 128.000000 32.000000"
+}
+{ // #55
+}
+{ // #56
+"absmin" "-465.000000 -769.000000 31.000000"
+"absmax" "-463.000000 -767.000000 33.000000"
+"origin" "-464.000000 -768.000000 32.000000"
+}
+{ // #57
+}
+{ // #58
+}
+{ // #59
+}
+{ // #60
+"absmin" "511.000000 -833.000000 175.000000"
+"absmax" "513.000000 -831.000000 177.000000"
+"origin" "512.000000 -832.000000 176.000000"
+}
+{ // #61
+}
+{ // #62
+"absmin" "207.000000 191.000000 31.000000"
+"absmax" "209.000000 193.000000 33.000000"
+"origin" "208.000000 192.000000 32.000000"
+}
+{ // #63
+}
+{ // #64
+}
+{ // #65
+}
+{ // #66
+}
+{ // #67
+}
+{ // #68
+}
+{ // #69
+"absmin" "-465.000000 -833.000000 31.000000"
+"absmax" "-463.000000 -831.000000 33.000000"
+"origin" "-464.000000 -832.000000 32.000000"
+}
+{ // #70
+}
+{ // #71
+}
+{ // #72
+"absmin" "-529.000000 -769.000000 31.000000"
+"absmax" "-527.000000 -767.000000 33.000000"
+"origin" "-528.000000 -768.000000 32.000000"
+}
+{ // #73
+"absmin" "207.000000 127.000000 31.000000"
+"absmax" "209.000000 129.000000 33.000000"
+"origin" "208.000000 128.000000 32.000000"
+}
+{ // #74
+"absmin" "207.000000 127.000000 31.000000"
+"absmax" "209.000000 129.000000 33.000000"
+"origin" "208.000000 128.000000 32.000000"
+}
+{ // #75
+"absmin" "511.000000 -897.000000 175.000000"
+"absmax" "513.000000 -895.000000 177.000000"
+"origin" "512.000000 -896.000000 176.000000"
+}
+{ // #76
+"absmin" "-465.000000 -769.000000 31.000000"
+"absmax" "-463.000000 -767.000000 33.000000"
+"origin" "-464.000000 -768.000000 32.000000"
+}
+{ // #77
+"absmin" "-529.000000 -769.000000 31.000000"
+"absmax" "-527.000000 -767.000000 33.000000"
+"origin" "-528.000000 -768.000000 32.000000"
+}
+{ // #78
+}
+{ // #79
+"modelindex" "8.000000"
+"absmin" "140.841248 155.618607 -0.968750"
+"absmax" "142.841248 157.618607 1.031250"
+"ltime" "134.443253"
+"movetype" "10.000000"
+"origin" "141.841248 156.618607 0.031250"
+"angles" "519.781921 587.752991 130.314072"
+"model" "progs/smallgib.mdl"
+"think" "decay"
+"nextthink" "155.131989"
+"flags" "512.000000"
+"fadecount" "6.000000"
+}
+{ // #80
+"absmin" "207.000000 127.000000 31.000000"
+"absmax" "209.000000 129.000000 33.000000"
+"origin" "208.000000 128.000000 32.000000"
+}
+{ // #81
+}
+{ // #82
+}
+{ // #83
+"modelindex" "10.000000"
+"absmin" "16.516695 182.280151 -0.968750"
+"absmax" "18.516695 184.280151 1.031250"
+"ltime" "137.395905"
+"movetype" "10.000000"
+"origin" "17.516695 183.280151 0.031250"
+"angles" "354.634613 278.206360 46.151646"
+"model" "progs/gib2.mdl"
+"think" "decay"
+"nextthink" "158.530350"
+"flags" "512.000000"
+"scale" "1.000000"
+"fadecount" "6.000000"
+}
+{ // #84
+}
+{ // #85
+"modelindex" "11.000000"
+"absmin" "-26.629250 69.366798 -0.968750"
+"absmax" "-24.629250 71.366798 1.031250"
+"ltime" "137.395905"
+"movetype" "10.000000"
+"origin" "-25.629250 70.366798 0.031250"
+"angles" "369.800385 71.121094 202.617523"
+"model" "progs/gib3.mdl"
+"think" "decay"
+"nextthink" "156.376877"
+"flags" "512.000000"
+"scale" "1.000000"
+"fadecount" "6.000000"
+}
+{ // #86
+}
+{ // #87
+}
+{ // #88
+"absmin" "-465.000000 -769.000000 31.000000"
+"absmax" "-463.000000 -767.000000 33.000000"
+"origin" "-464.000000 -768.000000 32.000000"
+}
+{ // #89
+}
+{ // #90
+}
+{ // #91
+"absmin" "143.000000 191.000000 31.000000"
+"absmax" "145.000000 193.000000 33.000000"
+"origin" "144.000000 192.000000 32.000000"
+}
+{ // #92
+}
+{ // #93
+"absmin" "-465.000000 -833.000000 31.000000"
+"absmax" "-463.000000 -831.000000 33.000000"
+"origin" "-464.000000 -832.000000 32.000000"
+}
+{ // #94
+}
+{ // #95
+}
+{ // #96
+"absmin" "511.000000 -897.000000 175.000000"
+"absmax" "513.000000 -895.000000 177.000000"
+"origin" "512.000000 -896.000000 176.000000"
+}
+{ // #97
+"modelindex" "8.000000"
+"absmin" "214.764877 140.015030 -0.968750"
+"absmax" "216.764877 142.015030 1.031250"
+"ltime" "134.443253"
+"movetype" "10.000000"
+"origin" "215.764877 141.015030 0.031250"
+"angles" "194.064819 675.398010 8.816569"
+"model" "progs/smallgib.mdl"
+"think" "decay"
+"nextthink" "154.214325"
+"flags" "512.000000"
+"fadecount" "6.000000"
+}
+{ // #98
+}
+{ // #99
+}
+{ // #100
+"modelindex" "8.000000"
+"absmin" "103.340599 -89.010933 -0.968750"
+"absmax" "105.340599 -87.010933 1.031250"
+"ltime" "137.395905"
+"movetype" "10.000000"
+"origin" "104.340599 -88.010933 0.031250"
+"angles" "244.081253 377.072510 29.686666"
+"model" "progs/smallgib.mdl"
+"think" "decay"
+"nextthink" "158.505325"
+"flags" "512.000000"
+"scale" "1.000000"
+"fadecount" "6.000000"
+}
+{ // #101
+}
+{ // #102
+}
+{ // #103
+}
+{ // #104
+}
+{ // #105
+}
+{ // #106
+"modelindex" "8.000000"
+"absmin" "156.171432 63.577950 -0.968750"
+"absmax" "158.171432 65.577950 1.031250"
+"ltime" "137.395905"
+"movetype" "10.000000"
+"origin" "157.171432 64.577950 0.031250"
+"angles" "247.226700 283.312042 585.098389"
+"model" "progs/smallgib.mdl"
+"think" "decay"
+"nextthink" "156.399002"
+"flags" "512.000000"
+"scale" "1.000000"
+"fadecount" "6.000000"
+}
+{ // #107
+"absmin" "575.000000 -897.000000 175.000000"
+"absmax" "577.000000 -895.000000 177.000000"
+"origin" "576.000000 -896.000000 176.000000"
+}
+{ // #108
+}
+{ // #109
+"absmin" "207.000000 191.000000 31.000000"
+"absmax" "209.000000 193.000000 33.000000"
+"origin" "208.000000 192.000000 32.000000"
+}
+{ // #110
+"modelindex" "8.000000"
+"absmin" "56.684917 -250.367050 -0.968750"
+"absmax" "58.684917 -248.367050 1.031250"
+"ltime" "143.600647"
+"movetype" "10.000000"
+"origin" "57.684917 -249.367050 0.031250"
+"angles" "140.092972 253.536224 280.435822"
+"model" "progs/smallgib.mdl"
+"think" "decay"
+"nextthink" "152.242722"
+"flags" "512.000000"
+}
+{ // #111
+"absmin" "-465.000000 -833.000000 31.000000"
+"absmax" "-463.000000 -831.000000 33.000000"
+"origin" "-464.000000 -832.000000 32.000000"
+}
+{ // #112
+}
+{ // #113
+"modelindex" "57.000000"
+"absmin" "58.149384 -264.169495 -0.968750"
+"absmax" "92.149384 -230.169495 57.031250"
+"movetype" "4.000000"
+"origin" "75.149384 -247.169495 24.031250"
+"velocity" "-0.815036 -0.579408 -0.001534"
+"angles" "0.000000 67.143860 0.000000"
+"classname" "monster_army"
+"model" "progs/soldier_headless.mdl"
+"frame" "17.000000"
+"mins" "-16.000000 -16.000000 -24.000000"
+"maxs" "16.000000 16.000000 32.000000"
+"size" "32.000000 32.000000 56.000000"
+"touch" "SUB_Null"
+"use" "monster_use"
+"think" "decay"
+"thinkA" "flyDeathLoop"
+"nextthink" "154.600708"
+"view_ofs" "0.000000 0.000000 25.000000"
+"netname" "Grunt"
+"enemy" "1"
+"flags" "544.000000"
+"max_health" "100.000000"
+"waterlevel" "-1.000000"
+"watertype" "-1.000000"
+"ideal_yaw" "45.000000"
+"yaw_speed" "20.000000"
+"goalentity" "1"
+"noise" "soldier/sight1.wav"
+"clip" "2.000000"
+"th_stand" "army_stand1"
+"th_walk" "army_walk1"
+"th_run" "army_run1"
+"th_missile" "army_atk1"
+"th_pain" "army_pain"
+"th_die" "army_die"
+"lefty" "1.000000"
+"search_time" "148.583496"
+"health_head" "-62.000000"
+"health_head_max" "20.000000"
+"head_offset" "6.000000 0.000000 21.000000"
+"head_size" "12.000000"
+"monsterflags" "28.000000"
+"gib_threshold" "75.000000"
+"lasthit_direction" "-0.815036 -0.579408 -0.001534"
+"fadecount" "6.000000"
+"walkframe" "0.100000"
+"attack_finished" "143.029495"
+"show_hostile" "144.583496"
+"cnt" "5.000000"
+"killstring" " was shot by Junta's MP
+"
+"type" "monster_army"
+}
+{ // #114
+}
+{ // #115
+}
+{ // #116
+}
+{ // #117
+}
+{ // #118
+}
+{ // #119
+"modelindex" "8.000000"
+"absmin" "153.919281 200.230576 -0.968750"
+"absmax" "155.919281 202.230576 1.031250"
+"ltime" "134.443253"
+"movetype" "10.000000"
+"origin" "154.919281 201.230576 0.031250"
+"angles" "401.665222 368.407166 359.590088"
+"model" "progs/smallgib.mdl"
+"think" "decay"
+"nextthink" "152.079926"
+"flags" "512.000000"
+"fadecount" "6.000000"
+}
+{ // #120
+}
+{ // #121
+}
+{ // #122
+}
+{ // #123
+}
+{ // #124
+"absmin" "511.000000 -833.000000 175.000000"
+"absmax" "513.000000 -831.000000 177.000000"
+"origin" "512.000000 -832.000000 176.000000"
+}
+{ // #125
+}
+{ // #126
+"absmin" "575.000000 -833.000000 175.000000"
+"absmax" "577.000000 -831.000000 177.000000"
+"origin" "576.000000 -832.000000 176.000000"
+}
+{ // #127
+"modelindex" "8.000000"
+"absmin" "-5.086956 -230.537964 -0.968750"
+"absmax" "-3.086956 -228.537964 1.031250"
+"ltime" "143.600647"
+"movetype" "10.000000"
+"origin" "-4.086956 -229.537964 0.031250"
+"angles" "499.471954 369.983643 328.461212"
+"model" "progs/smallgib.mdl"
+"think" "decay"
+"nextthink" "152.892746"
+"flags" "512.000000"
+}
+{ // #128
+}
+{ // #129
+"modelindex" "8.000000"
+"absmin" "-90.178970 -317.228851 -0.968750"
+"absmax" "-88.178970 -315.228851 1.031250"
+"ltime" "143.600647"
+"movetype" "10.000000"
+"origin" "-89.178970 -316.228851 0.031250"
+"angles" "85.162041 240.822540 264.215790"
+"model" "progs/smallgib.mdl"
+"think" "decay"
+"nextthink" "155.250534"
+"flags" "512.000000"
+}
+{ // #130
+}
+{ // #131
+}
+{ // #132
+"absmin" "-465.000000 -769.000000 31.000000"
+"absmax" "-463.000000 -767.000000 33.000000"
+"origin" "-464.000000 -768.000000 32.000000"
+}
+{ // #133
+"absmin" "575.000000 -897.000000 175.000000"
+"absmax" "577.000000 -895.000000 177.000000"
+"origin" "576.000000 -896.000000 176.000000"
+}
+{ // #134
+"modelindex" "8.000000"
+"absmin" "-69.893295 -314.144409 -0.968750"
+"absmax" "-67.893295 -312.144409 1.031250"
+"ltime" "143.600647"
+"movetype" "10.000000"
+"origin" "-68.893295 -313.144409 0.031250"
+"angles" "141.914780 188.728943 510.009521"
+"model" "progs/smallgib.mdl"
+"think" "decay"
+"nextthink" "152.204422"
+"flags" "512.000000"
+}
+{ // #135
+}
+{ // #136
+}
+{ // #137
+}
+{ // #138
+}
+{ // #139
+}
+{ // #140
+}
+{ // #141
+}
+{ // #142
+}
+{ // #143
+}
+{ // #144
+}
+{ // #145
+}
+{ // #146
+"modelindex" "36.000000"
+"absmin" "80.229614 -316.768646 0.031250"
+"absmax" "142.229614 -254.768646 36.031250"
+"movetype" "6.000000"
+"solid" "1.000000"
+"origin" "111.229614 -285.768646 4.031250"
+"model" "progs/health_drop.spr"
+"frame" "1.000000"
+"mins" "-16.000000 -16.000000 -4.000000"
+"maxs" "16.000000 16.000000 32.000000"
+"size" "32.000000 32.000000 36.000000"
+"touch" "health_drop_touch"
+"think" "SUB_Remove"
+"nextthink" "158.600647"
+"health" "3.000000"
+"flags" "768.000000"
+"waterlevel" "1.000000"
+"watertype" "-1.000000"
+"scale" "0.100000"
+"fA" "1.000000"
+}
+{ // #147
+}
+{ // #148
+"modelindex" "8.000000"
+"absmin" "191.677551 76.535240 -0.968750"
+"absmax" "193.677551 78.535240 1.031250"
+"ltime" "134.443253"
+"movetype" "10.000000"
+"origin" "192.677551 77.535240 0.031250"
+"angles" "89.296555 119.733902 193.675446"
+"model" "progs/smallgib.mdl"
+"think" "decay"
+"nextthink" "152.560425"
+"flags" "512.000000"
+"fadecount" "6.000000"
+}
+{ // #149
+}
+{ // #150
+}
+{ // #151
+}
+{ // #152
+"modelindex" "35.000000"
+"absmin" "26.863369 57.322411 0.031250"
+"absmax" "88.863373 119.322411 36.031250"
+"movetype" "6.000000"
+"solid" "1.000000"
+"origin" "57.863369 88.322411 4.031250"
+"model" "progs/ammo/ammo_drop.spr"
+"frame" "3.000000"
+"mins" "-16.000000 -16.000000 -4.000000"
+"maxs" "16.000000 16.000000 32.000000"
+"size" "32.000000 32.000000 36.000000"
+"touch" "ammo_drop_touch"
+"think" "SUB_Remove"
+"nextthink" "151.472321"
+"ammo_shells" "4.000000"
+"flags" "768.000000"
+"waterlevel" "1.000000"
+"watertype" "-1.000000"
+"scale" "0.100000"
+"fA" "1.000000"
+}
+{ // #153
+}
+{ // #154
+}
+// 155 edicts

@@ -1,0 +1,545 @@
+5
+respawntest___________kills:__0/__0____
+4097.000000
+100.000000
+0.000000
+0.000000
+50.000000
+0.000000
+0.000000
+1.000000
+0.000000
+0.000000
+0.000000
+0.000000
+0.000000
+0.000000
+0.000000
+0.000000
+1
+respawntest
+360.086114
+m
+mmnmmommommnonmmonqnmmo
+abcdefghijklmnopqrstuvwxyzyxwvutsrqponmlkjihgfedcba
+mmmmmaaaaammmmmaaaaaabcdefgabcdefg
+mamamamamama
+jklmnopqrstuvwxyzyxwvutsrqponmlkj
+nmonqnmomnmomomno
+mmmaaaabcdefgmmmmaaaammmaamm
+mmmaaammmaaammmabcdefaaaammmmabcdefmmmaaaa
+aaaaaaaazzzzzzzz
+mmamammmmammamamaaamammma
+abcdefghijklmnopqrrqponmlkjihgfedcba
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+a
+{
+"self" "1"
+"other" "0"
+"world" "0"
+"time" "360.069672"
+"frametime" "0.016455"
+"force_retouch" "0.000000"
+"mapname" "respawntest"
+"deathmatch" "0.000000"
+"coop" "0.000000"
+"teamplay" "0.000000"
+"serverflags" "0.000000"
+"total_secrets" "0.000000"
+"total_monsters" "0.000000"
+"found_secrets" "0.000000"
+"killed_monsters" "0.000000"
+"parm1" "4097.000000"
+"parm2" "100.000000"
+"parm3" "0.000000"
+"parm4" "0.000000"
+"parm5" "50.000000"
+"parm6" "0.000000"
+"parm7" "0.000000"
+"parm8" "1.000000"
+"parm9" "0.000000"
+"parm10" "0.000000"
+"parm11" "0.000000"
+"parm12" "0.000000"
+"parm13" "0.000000"
+"parm14" "0.000000"
+"parm15" "0.000000"
+"parm16" "0.000000"
+"trace_allsolid" "0.000000"
+"trace_startsolid" "0.000000"
+"trace_fraction" "0.119154"
+"trace_plane_dist" "0.000000"
+"trace_ent" "0"
+"trace_inopen" "1.000000"
+"trace_inwater" "0.000000"
+"msg_entity" "0"
+"movedist" "0.000000"
+"gameover" "0.000000"
+"string_null" ""
+"newmis" "0"
+"activator" "1"
+"damage_attacker" "0"
+"framecount" "21701.000000"
+"skill" "1.000000"
+"wind_ent" "0"
+"multi_head" "0"
+"armorstats.body_resistance" "0.000000"
+"armorstats.body_mitigation" "0.000000"
+"armorstats.head_resistance" "0.000000"
+"armorstats.head_mitigation" "0.000000"
+"armorstats.explosives_resistance" "0.000000"
+"grenade_handler" "22"
+"enemy_vis" "0.000000"
+"enemy_infront" "0.000000"
+"enemy_range" "0.000000"
+"enemy_yaw" "0.000000"
+"sight_entity" "0"
+"sight_entity_time" "0.000000"
+"lastspawn" "0"
+"bodyqueue_head" "2"
+"modelindex_eyes" "3.000000"
+"modelindex_player" "2.000000"
+"intermission_running" "0.000000"
+"intermission_exittime" "0.000000"
+"nextmap" ""
+"s" "0"
+"keyType" ""
+"coop_time" "0.000000"
+"intermission" "0.000000"
+"inter_text" ""
+"trace_debug" "0.000000"
+"skill_head" "0"
+"curTgt" ""
+"trig_cdtrack" "0.000000"
+"le1" "0"
+"le2" "0"
+"lightning_end" "0.000000"
+"hknight_type" "0.000000"
+"wave_number" "0.000000"
+"wave_budget" "0.000000"
+"wave_budget_spent" "0.000000"
+"spawn_cursor" "0"
+"grid_index" "0.000000"
+"reward_wave_internal" "0.000000"
+"next_spawn_point_item" "0"
+"should_rewards_spawn" "0.000000"
+"was_reward_collected" "0.000000"
+"key_wave_internal" "0.000000"
+"max_keys_to_spawn" "0.000000"
+"keys_spawned" "0.000000"
+"should_key_spawn" "0.000000"
+"was_key_collected" "0.000000"
+"countdown_timer" "0.000000"
+"player_ref" "0"
+"has_initial_weapon" "0.000000"
+}
+{ // #0
+"modelindex" "1.000000"
+"movetype" "7.000000"
+"solid" "4.000000"
+"classname" "worldspawn"
+"model" "maps/respawntest.bsp"
+"wad" ""
+"include" ""
+"model2" ""
+}
+{ // #1
+"modelindex" "2.000000"
+"absmin" "-85.398163 -342.475708 -0.968750"
+"absmax" "-51.398163 -308.475708 57.031250"
+"movetype" "3.000000"
+"solid" "3.000000"
+"origin" "-68.398163 -325.475708 24.031250"
+"oldorigin" "-68.398163 -325.475708 24.031250"
+"angles" "-3.621826 23.406372 0.000000"
+"classname" "player"
+"model" "progs/player.mdl"
+"frame" "14.000000"
+"mins" "-16.000000 -16.000000 -24.000000"
+"maxs" "16.000000 16.000000 32.000000"
+"size" "32.000000 32.000000 56.000000"
+"think" "player_stand1"
+"thinkA" "trailPlayer"
+"nextthinkA" "360.176605"
+"nextthink" "360.091797"
+"health" "100.000000"
+"weapon" "1.000000"
+"weaponmodel" "progs/v_pistol.mdl"
+"currentammo" "200.000000"
+"ammo_shells" "18.000000"
+"ammo_nails" "200.000000"
+"ammo_rockets" "6.000000"
+"ammo_cells" "16.000000"
+"ammo_bullets" "80.000000"
+"items" "12927.000000"
+"takedamage" "2.000000"
+"view_ofs" "0.000000 0.000000 22.000000"
+"v_angle" "10.865479 23.406372 0.000000"
+"netname" "player"
+"flags" "4616.000000"
+"colormap" "1.000000"
+"team" "1.000000"
+"max_health" "100.000000"
+"armorvalue" "200.000000"
+"watertype" "-1.000000"
+"phys_speed" "320.000000"
+"phys_friction" "8.000000"
+"phys_gravity" "1.000000"
+"phys_acceleration" "1.000000"
+"phys_airacceleration" "1.000000"
+"phys_airfriction" "0.100000"
+"entity_type" "1.000000"
+"adrenaline" "1.000000"
+"clip" "1.000000"
+"th_pain" "player_pain"
+"th_die" "PlayerDie"
+"trail1" "-68.398163 -325.475708 24.031250"
+"trail2" "-68.398163 -325.475708 24.031250"
+"trail3" "-68.398163 -325.475708 24.031250"
+"trail4" "-68.398163 -325.475708 24.031250"
+"info_stay_time" "72000.000000"
+"info_trace_time" "360.269714"
+"slide_time" "11.992276"
+"laststep" "4.000000"
+"crouch_timer" "12.436156"
+"footstep_timer" "11.500410"
+"quickmelee_model" "progs/v_pistol.mdl"
+"quickmelee_weapon" "1.000000"
+"chaingun_speed" "0.100000"
+"current_airacceleration" "1.000000"
+"current_acceleration" "1.000000"
+"speedmodifier" "1.000000"
+"walkframe" "3.000000"
+"attack_finished" "1.279018"
+"jump_flag" "-25.594080"
+"svflags" "-25.594080"
+"air_finished" "372.069672"
+"dmg" "2.000000"
+"fog_density" "-1.000000"
+"fog_sky" "-1.000000"
+}
+{ // #2
+"classname" "bodyqueue"
+"owner" "3"
+}
+{ // #3
+"classname" "bodyqueue"
+"owner" "4"
+}
+{ // #4
+"classname" "bodyqueue"
+"owner" "5"
+}
+{ // #5
+"classname" "bodyqueue"
+"owner" "2"
+}
+{ // #6
+"absmin" "-65.000000 -257.000000 -1.000000"
+"absmax" "-31.000000 -223.000000 57.000000"
+"origin" "-48.000000 -240.000000 24.000000"
+"classname" "info_player_start"
+"mins" "-16.000000 -16.000000 -24.000000"
+"maxs" "16.000000 16.000000 32.000000"
+"size" "32.000000 32.000000 56.000000"
+"fog_density" "-1.000000"
+"fog_density2" "-1.000000"
+"fog_sky" "-1.000000"
+"fog_sky2" "-1.000000"
+}
+{ // #7
+"modelindex" "44.000000"
+"absmin" "49.000000 -111.000000 0.031250"
+"absmax" "111.000000 -49.000000 56.031250"
+"movetype" "6.000000"
+"solid" "1.000000"
+"origin" "80.000000 -80.000000 0.031250"
+"classname" "item_armor2"
+"model" "progs/armor.mdl"
+"skin" "1.000000"
+"mins" "-16.000000 -16.000000 0.000000"
+"maxs" "16.000000 16.000000 56.000000"
+"size" "32.000000 32.000000 56.000000"
+"touch" "armor_touch"
+"use" "ItemUse"
+"think" "ItemPrespawnFlicker"
+"flags" "768.000000"
+"alpha" "1.000000"
+"wad" "progs/armor.mdl"
+"include" "progs/armor.mdl"
+"model2" "progs/armor.mdl"
+"attack_finished" "14.660730"
+"wait" "5.000000"
+"type" "item"
+}
+{ // #8
+"modelindex" "44.000000"
+"absmin" "113.000000 -111.000000 0.031250"
+"absmax" "175.000000 -49.000000 56.031250"
+"movetype" "6.000000"
+"solid" "1.000000"
+"origin" "144.000000 -80.000000 0.031250"
+"classname" "item_armorInv"
+"model" "progs/armor.mdl"
+"skin" "2.000000"
+"mins" "-16.000000 -16.000000 0.000000"
+"maxs" "16.000000 16.000000 56.000000"
+"size" "32.000000 32.000000 56.000000"
+"touch" "armor_touch"
+"use" "ItemUse"
+"think" "ItemPrespawnFlicker"
+"flags" "768.000000"
+"alpha" "1.000000"
+"wad" "progs/armor.mdl"
+"include" "progs/armor.mdl"
+"model2" "progs/armor.mdl"
+"attack_finished" "14.868690"
+"wait" "5.000000"
+"type" "item"
+}
+{ // #9
+"modelindex" "44.000000"
+"absmin" "-15.000000 -111.000000 0.031250"
+"absmax" "47.000000 -49.000000 56.031250"
+"movetype" "6.000000"
+"solid" "1.000000"
+"origin" "16.000000 -80.000000 0.031250"
+"classname" "item_armor1"
+"model" "progs/armor.mdl"
+"mins" "-16.000000 -16.000000 0.000000"
+"maxs" "16.000000 16.000000 56.000000"
+"size" "32.000000 32.000000 56.000000"
+"touch" "armor_touch"
+"use" "ItemUse"
+"think" "ItemPrespawnFlicker"
+"flags" "768.000000"
+"alpha" "1.000000"
+"wad" "progs/armor.mdl"
+"include" "progs/armor.mdl"
+"model2" "progs/armor.mdl"
+"attack_finished" "14.468774"
+"wait" "5.000000"
+"type" "item"
+}
+{ // #10
+}
+{ // #11
+}
+{ // #12
+"modelindex" "47.000000"
+"absmin" "161.000000 -207.000000 0.031250"
+"absmax" "223.000000 -145.000000 56.031250"
+"movetype" "6.000000"
+"solid" "1.000000"
+"origin" "176.000000 -192.000000 0.031250"
+"classname" "item_health"
+"model" "progs/health_b.mdl"
+"maxs" "32.000000 32.000000 56.000000"
+"size" "32.000000 32.000000 56.000000"
+"touch" "health_touch"
+"use" "ItemUse"
+"think" "ItemPlace"
+"flags" "768.000000"
+"noise" "items/health1.wav"
+"wad" "progs/health_b.mdl"
+"include" "progs/health_b.mdl"
+"model2" "progs/health_b.mdl"
+"fB" "30.000000"
+"wait" "5.000000"
+"healamount" "30.000000"
+"heallimit" "100.000000"
+"extra_maxs" "32.000000 32.000000 56.000000"
+"type" "item"
+}
+{ // #13
+}
+{ // #14
+}
+{ // #15
+}
+{ // #16
+"modelindex" "52.000000"
+"absmin" "305.000000 -127.000000 0.031250"
+"absmax" "367.000000 -65.000000 56.031250"
+"movetype" "6.000000"
+"origin" "336.000000 -96.000000 0.031250"
+"classname" "weapon_grenadelauncher"
+"mins" "-16.000000 -16.000000 0.000000"
+"maxs" "16.000000 16.000000 56.000000"
+"size" "32.000000 32.000000 56.000000"
+"touch" "weapon_touch"
+"use" "ItemUse"
+"think" "SUB_regen"
+"weapon" "16.000000"
+"netname" "Shogo-Kenbishi Auto-Load"
+"flags" "768.000000"
+"wad" "progs/g_grenade.mdl"
+"include" "progs/g_grenade.mdl"
+"model2" "progs/g_grenade.mdl"
+"wait" "5.000000"
+"type" "item"
+}
+{ // #17
+"modelindex" "53.000000"
+"absmin" "305.000000 -191.000000 0.031250"
+"absmax" "367.000000 -129.000000 56.031250"
+"movetype" "6.000000"
+"origin" "336.000000 -160.000000 0.031250"
+"classname" "weapon_lightning"
+"mins" "-16.000000 -16.000000 0.000000"
+"maxs" "16.000000 16.000000 56.000000"
+"size" "32.000000 32.000000 56.000000"
+"touch" "weapon_touch"
+"use" "ItemUse"
+"think" "SUB_regen"
+"weapon" "64.000000"
+"netname" "Lightning Rod"
+"flags" "768.000000"
+"wad" "progs/g_shock.mdl"
+"include" "progs/g_shock.mdl"
+"model2" "progs/g_shock.mdl"
+"wait" "5.000000"
+"type" "item"
+}
+{ // #18
+"modelindex" "54.000000"
+"absmin" "305.000000 -255.000000 0.031250"
+"absmax" "367.000000 -193.000000 56.031250"
+"movetype" "6.000000"
+"origin" "336.000000 -224.000000 0.031250"
+"classname" "weapon_nailgun"
+"mins" "-16.000000 -16.000000 0.000000"
+"maxs" "16.000000 16.000000 56.000000"
+"size" "32.000000 32.000000 56.000000"
+"touch" "weapon_touch"
+"use" "ItemUse"
+"think" "SUB_regen"
+"weapon" "4.000000"
+"netname" "Seburo-Sendai C390 x 2"
+"flags" "768.000000"
+"wad" "progs/g_smgs.mdl"
+"include" "progs/g_smgs.mdl"
+"model2" "progs/g_smgs.mdl"
+"wait" "5.000000"
+"type" "item"
+}
+{ // #19
+"modelindex" "55.000000"
+"absmin" "305.000000 -319.000000 0.031250"
+"absmax" "367.000000 -257.000000 56.031250"
+"movetype" "6.000000"
+"origin" "336.000000 -288.000000 0.031250"
+"classname" "weapon_rocketlauncher"
+"mins" "-16.000000 -16.000000 0.000000"
+"maxs" "16.000000 16.000000 56.000000"
+"size" "32.000000 32.000000 56.000000"
+"touch" "weapon_touch"
+"use" "ItemUse"
+"think" "SUB_regen"
+"weapon" "32.000000"
+"netname" "Hiro-Enki Y.T. Prototype v2"
+"flags" "768.000000"
+"wad" "progs/g_gauss.mdl"
+"include" "progs/g_gauss.mdl"
+"model2" "progs/g_gauss.mdl"
+"wait" "5.000000"
+"type" "item"
+}
+{ // #20
+"modelindex" "56.000000"
+"absmin" "305.000000 -383.000000 0.031250"
+"absmax" "367.000000 -321.000000 56.031250"
+"movetype" "6.000000"
+"origin" "336.000000 -352.000000 0.031250"
+"classname" "weapon_supernailgun"
+"mins" "-16.000000 -16.000000 0.000000"
+"maxs" "16.000000 16.000000 56.000000"
+"size" "32.000000 32.000000 56.000000"
+"touch" "weapon_touch"
+"use" "ItemUse"
+"think" "SUB_regen"
+"weapon" "8.000000"
+"netname" "Megatech HAW201"
+"flags" "768.000000"
+"wad" "progs/g_chaingun.mdl"
+"include" "progs/g_chaingun.mdl"
+"model2" "progs/g_chaingun.mdl"
+"wait" "5.000000"
+"type" "item"
+}
+{ // #21
+"modelindex" "57.000000"
+"absmin" "305.000000 -447.000000 0.031250"
+"absmax" "367.000000 -385.000000 56.031250"
+"movetype" "6.000000"
+"origin" "336.000000 -416.000000 0.031250"
+"classname" "weapon_supershotgun"
+"mins" "-16.000000 -16.000000 0.000000"
+"maxs" "16.000000 16.000000 56.000000"
+"size" "32.000000 32.000000 56.000000"
+"touch" "weapon_touch"
+"use" "ItemUse"
+"think" "SUB_regen"
+"weapon" "2.000000"
+"netname" "Megatech A8"
+"flags" "768.000000"
+"wad" "progs/g_shotgun.mdl"
+"include" "progs/g_shotgun.mdl"
+"model2" "progs/g_shotgun.mdl"
+"wait" "5.000000"
+"type" "item"
+}
+{ // #22
+"classname" "GrenadeHandler"
+}
+// 23 edicts

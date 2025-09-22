@@ -1,0 +1,114 @@
+// Game: Quake
+// Format: Valve
+// entity 0
+{
+"mapversion" "220"
+"wad" ""
+"classname" "worldspawn"
+"_tb_mod" "sprawl"
+"_tb_def" "builtin:sprawl.fgd"
+// brush 0
+{
+( -112 -128 -16 ) ( -112 -127 -16 ) ( -112 -128 -15 ) __TB_empty [ 0 -1 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( -112 -448 -16 ) ( -112 -448 -15 ) ( -111 -448 -16 ) __TB_empty [ 1 0 0 0 ] [ 0 0 -1 0 ] 270 1 1
+( -112 -128 -16 ) ( -111 -128 -16 ) ( -112 -127 -16 ) __TB_empty [ -1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
+( 16 0 0 ) ( 16 1 0 ) ( 17 0 0 ) __TB_empty [ 1 0 0 0 ] [ 0 -1 0 0 ] 270 1 1
+( 16 0 16 ) ( 17 0 16 ) ( 16 0 17 ) __TB_empty [ -1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( 480 0 16 ) ( 480 0 17 ) ( 480 1 16 ) __TB_empty [ 0 1 0 0 ] [ 0 0 -1 0 ] 270 1 1
+}
+}
+// entity 1
+{
+"classname" "info_player_start"
+"origin" "-48 -240 24"
+}
+// entity 2
+{
+"classname" "item_armor2"
+"origin" "80 -80 0"
+"wait" "5"
+}
+// entity 3
+{
+"classname" "item_armorInv"
+"origin" "144 -80 0"
+"wait" "5"
+}
+// entity 4
+{
+"classname" "item_armor1"
+"origin" "16 -80 0"
+"wait" "5"
+}
+// entity 5
+{
+"classname" "item_bullets"
+"origin" "32 -192 0"
+"wait" "5"
+}
+// entity 6
+{
+"classname" "item_cells"
+"origin" "96 -192 0"
+"wait" "5"
+}
+// entity 7
+{
+"classname" "item_health"
+"origin" "176 -192 0"
+"wait" "5"
+}
+// entity 8
+{
+"classname" "item_rockets"
+"origin" "176 -256 0"
+"wait" "5"
+}
+// entity 9
+{
+"classname" "item_shells"
+"origin" "96 -256 0"
+"wait" "5"
+}
+// entity 10
+{
+"classname" "item_spikes"
+"origin" "32 -256 0"
+"wait" "5"
+}
+// entity 11
+{
+"classname" "weapon_grenadelauncher"
+"origin" "336 -96 0"
+"wait" "5"
+}
+// entity 12
+{
+"classname" "weapon_lightning"
+"origin" "336 -160 0"
+"wait" "5"
+}
+// entity 13
+{
+"classname" "weapon_nailgun"
+"origin" "336 -224 0"
+"wait" "5"
+}
+// entity 14
+{
+"classname" "weapon_rocketlauncher"
+"origin" "336 -288 0"
+"wait" "5"
+}
+// entity 15
+{
+"classname" "weapon_supernailgun"
+"origin" "336 -352 0"
+"wait" "5"
+}
+// entity 16
+{
+"classname" "weapon_supershotgun"
+"origin" "336 -416 0"
+"wait" "5"
+}
